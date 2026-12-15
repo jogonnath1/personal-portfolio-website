@@ -5,6 +5,11 @@ A multi-page **Personal Portfolio Website** built with **semantic HTML5** and **
 - **GitHub Repository:** `https://github.com/jogonnath1/personal-portfolio-website`
 - **Live Portfolio (GitHub Pages):** `https://jogonnath1.github.io/personal-portfolio-website/`
 
+## Course Information
+- **Submitted By:** Jogonnath Das Talukder (Department of Computer Science & Engineering, Leading University, Sylhet)
+- **Course Teacher:** Nargish Jahan
+- **Designation:** Adjunct Lecturer
+
 ## Pages & Features
 - **`index.html` (Home):** Website header and navigation bar, zoomed-out formal portrait, interactive pure-CSS bio focus tabs (`Overview`, `Academic Focus`, `Leadership Impact`), highlights grid, and copyright footer.
 - **`about.html` (About):** Personal information, Educational Background & Academic Results table, categorized HTML skills lists (`<ul>` / `<ol>`) with CSS proficiency bars, pure-CSS filterable Leadership & Achievements table, and 26 GeeksforGeeks verified certifications summary.
