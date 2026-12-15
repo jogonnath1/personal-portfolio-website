@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects &amp; Gallery | Jogonnath Das Talukder — Personal Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+    <!-- Header with Website Title & Navigation Menu -->
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="brand">
+                <h1 class="brand-title">Jogonnath Das Talukder</h1>
+                <p class="brand-subtitle">Personal Portfolio Website &bull; CSE Undergraduate</p>
+            </div>
+            <nav class="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html" class="active">Projects &amp; Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <section class="content-section" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects &amp; Hobbies Gallery</h2>
+            <p class="section-lead">
+                Explore my technical projects, research work, and creative campus hobbies. Filter by category or click Inspect Details on any card.
+            </p>
+
+            <!-- Pure CSS Interactive Category Filter -->
+            <div class="filter-wrapper">
+                <input type="radio" name="proj-filter" id="proj-all" class="css-radio-tab" checked>
+                <input type="radio" name="proj-filter" id="proj-web" class="css-radio-tab">
+                <input type="radio" name="proj-filter" id="proj-data" class="css-radio-tab">
+                <input type="radio" name="proj-filter" id="proj-prog" class="css-radio-tab">
+                <input type="radio" name="proj-filter" id="proj-creative" class="css-radio-tab">
+
+                <div class="filter-toolbar">
+                    <div class="filter-pills">
+                        <label for="proj-all" class="filter-btn">All (6)</label>
+                        <label for="proj-web" class="filter-btn">Web &amp; AI</label>
+                        <label for="proj-data" class="filter-btn">Data &amp; Research</label>
+                        <label for="proj-prog" class="filter-btn">Programming</label>
+                        <label for="proj-creative" class="filter-btn">Creative &amp; Hobbies</label>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card" data-category="data-research">
+                        <img src="images/project-data.jpg" alt="Data analysis dashboard displaying metrics and charts" class="project-img">
+                        <span class="project-tag">Project 01 &bull; Data &amp; Research</span>
+                        <h3>Fundamentals of Research &amp; Data Analysis</h3>
+                        <p>
+                            Completed during a two-month Research &amp; Data Analysis Trainee internship at Research Gateway.
+                            Focused on structured literature review, exploratory data analysis, statistical visualization,
+                            and interpreting real-world datasets for academic research reporting.
+                        </p>
+                        <div class="project-footer">
+                            <span class="project-tech">Python, Data Analytics, Research</span>
+                            <a href="#modal-1" class="btn btn-primary btn-sm">Inspect Details</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card" data-category="web-ai">
+                        <img src="images/project-web.jpg" alt="Responsive web application interface on desktop monitor" class="project-img">
+                        <span class="project-tag">Project 02 &bull; Web &amp; AI</span>
+                        <h3>AI Web Challenge &amp; Responsive Portfolio UI</h3>
+                        <p>
+                            Designed and built clean multi-page web interfaces inspired by participation in the
+                            AI Web Challenge (ILUPC 2026) and university web technology coursework. Emphasizes semantic
+                            HTML5 structure, responsive CSS Grid/Flexbox layouts, and accessible form design.
+                        </p>
+                        <div class="project-footer">
+                            <span class="project-tech">HTML5, CSS3, Responsive UI</span>
+                            <a href="#modal-2" class="btn btn-primary btn-sm">Inspect Details</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card" data-category="programming">
+                        <img src="images/project-coding.jpg" alt="Laptop displaying code editor beside algorithm flowchart notebook and trophy" class="project-img">
+                        <span class="project-tag">Project 03 &bull; Programming</span>
+                        <h3>Competitive Programming &amp; Algorithm Solutions</h3>
+                        <p>
+                            A curated collection of problem-solving implementations in C, C++, Python, and Java covering
+                            graph traversal (BFS/DFS), dynamic programming, and core data structures—earning First Runner-Up
+                            at the Intra IEEE Programming Contest (Junior) at Leading University.
+                        </p>
+                        <div class="project-footer">
+                            <span class="project-tech">C++, Python, Java, DSA</span>
+                            <a href="#modal-3" class="btn btn-primary btn-sm">Inspect Details</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 / Hobby -->
+                    <article class="project-card" data-category="creative-hobbies">
+                        <img src="images/hobby-photography.jpg" alt="DSLR camera and framed conference photo print in university auditorium" class="project-img">
+                        <span class="project-tag hobby-tag">Hobby 04 &bull; Photography</span>
+                        <h3>Campus Event &amp; Tech Photography (LUCC)</h3>
+                        <p>
+                            As Official Photographer for the Leading University Computer Club (LUCC), photography is my
+                            favorite creative hobby. I capture programming contests, technical workshops, robotics
+                            showcases, and student leadership milestones across campus.
+                        </p>
+                        <div class="project-footer">
+                            <span class="project-tech">Event Storytelling, Composition</span>
+                            <a href="#modal-4" class="btn btn-primary btn-sm">Inspect Details</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 5 -->
+                    <article class="project-card" data-category="web-ai">
+                        <img src="images/project-ai.jpg" alt="Ultrawide monitor displaying agentic AI and data pipeline workflow graph" class="project-img">
+                        <span class="project-tag">Project 05 &bull; Agentic AI &amp; Data</span>
+                        <h3>Agentic AI &amp; Data Engineering Pipeline Study</h3>
+                        <p>
+                            Hands-on architectural study combining Generative AI, Agentic AI workflows, and distributed
+                            data engineering concepts (Hadoop &amp; Spark). Explores how structured data pipelines feed
+                            analytical models and intelligent assistant tools.
+                        </p>
+                        <div class="project-footer">
+                            <span class="project-tech">Agentic AI, Hadoop, Spark, SQL</span>
+                            <a href="#modal-5" class="btn btn-primary btn-sm">Inspect Details</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 6 / Leadership Hobby -->
+                    <article class="project-card" data-category="creative-hobbies">
+                        <img src="images/project-leadership.jpg" alt="Conference registration landing page on laptop beside campus ambassador lanyard badge" class="project-img">
+                        <span class="project-tag hobby-tag">Hobby 06 &bull; Community &amp; Outreach</span>
+                        <h3>Campus &amp; Global Youth Tech Outreach</h3>
+                        <p>
+                            Beyond coding, I actively organize campus outreach campaigns and mobilize students for national
+                            robotics competitions and international AI congresses—bridging student communities with
+                            global youth innovation networks.
+                        </p>
+                        <div class="project-footer">
+                            <span class="project-tech">IEEE Outreach, IOY, Bangla Innovator</span>
+                            <a href="#modal-6" class="btn btn-primary btn-sm">Inspect Details</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pure CSS :target Project Detail Modals -->
+    <div id="modal-1" class="modal-backdrop">
+        <div class="modal-dialog">
+            <a href="#projects-heading" class="modal-close" aria-label="Close modal">&times;</a>
+            <img src="images/project-data.jpg" alt="Data analysis dashboard preview" class="modal-img">
+            <span class="project-tag">Project 01 &bull; Data &amp; Research</span>
+            <h3>Fundamentals of Research &amp; Data Analysis</h3>
+            <p>Completed during a two-month Research &amp; Data Analysis Trainee internship at Research Gateway.</p>
+            <div class="modal-meta">
+                <strong>Tools &amp; Focus:</strong> Python, Data Analytics, Spreadsheets, Research Methods<br>
+                <strong>Key Outcome:</strong> Completed 10-day intensive training and 2-month internship (Certificate ID: RG/FRBDA-202500).
+            </div>
+            <div class="button-group">
+                <a href="contact.html" class="btn btn-primary">Discuss This Project</a>
+                <a href="#projects-heading" class="btn btn-outline">Close</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-2" class="modal-backdrop">
+        <div class="modal-dialog">
+            <a href="#projects-heading" class="modal-close" aria-label="Close modal">&times;</a>
+            <img src="images/project-web.jpg" alt="Responsive web interface preview" class="modal-img">
+            <span class="project-tag">Project 02 &bull; Web &amp; AI</span>
+            <h3>AI Web Challenge &amp; Responsive Portfolio UI</h3>
+            <p>Semantic multi-page HTML5 and CSS3 interface layouts built with responsive Grid and Flexbox design.</p>
+            <div class="modal-meta">
+                <strong>Tools &amp; Focus:</strong> HTML5, CSS3, Responsive Web Design<br>
+                <strong>Key Outcome:</strong> Inspired by participation in ILUPC 2026 AI Web Challenge at Leading University.
+            </div>
+            <div class="button-group">
+                <a href="contact.html" class="btn btn-primary">Discuss This Project</a>
+                <a href="#projects-heading" class="btn btn-outline">Close</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-3" class="modal-backdrop">
+        <div class="modal-dialog">
+            <a href="#projects-heading" class="modal-close" aria-label="Close modal">&times;</a>
+            <img src="images/project-coding.jpg" alt="Competitive programming setup preview" class="modal-img">
+            <span class="project-tag">Project 03 &bull; Programming</span>
+            <h3>Competitive Programming &amp; Algorithm Solutions</h3>
+            <p>Graph traversal, dynamic programming, and core data structure solutions in C, C++, Python, and Java.</p>
+            <div class="modal-meta">
+                <strong>Tools &amp; Focus:</strong> C++, Python, Java, Data Structures &amp; Algorithms<br>
+                <strong>Key Outcome:</strong> Awarded First Runner-Up in the Intra IEEE Programming Contest (Junior).
+            </div>
+            <div class="button-group">
+                <a href="contact.html" class="btn btn-primary">Discuss This Project</a>
+                <a href="#projects-heading" class="btn btn-outline">Close</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-4" class="modal-backdrop">
+        <div class="modal-dialog">
+            <a href="#projects-heading" class="modal-close" aria-label="Close modal">&times;</a>
+            <img src="images/hobby-photography.jpg" alt="Campus photography preview" class="modal-img">
+            <span class="project-tag hobby-tag">Hobby 04 &bull; Photography</span>
+            <h3>Campus Event &amp; Tech Photography (LUCC)</h3>
+            <p>Visual documentation of university programming contests, tech workshops, and club events.</p>
+            <div class="modal-meta">
+                <strong>Focus:</strong> Event Storytelling, Composition, Club Documentation<br>
+                <strong>Key Outcome:</strong> Serving as Official Photographer for Leading University Computer Club (LUCC).
+            </div>
+            <div class="button-group">
+                <a href="contact.html" class="btn btn-primary">Connect About Photography</a>
+                <a href="#projects-heading" class="btn btn-outline">Close</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-5" class="modal-backdrop">
+        <div class="modal-dialog">
+            <a href="#projects-heading" class="modal-close" aria-label="Close modal">&times;</a>
+            <img src="images/project-ai.jpg" alt="Agentic AI workflow preview" class="modal-img">
+            <span class="project-tag">Project 05 &bull; Agentic AI &amp; Data</span>
+            <h3>Agentic AI &amp; Data Engineering Pipeline Study</h3>
+            <p>Architectural exploration connecting Generative AI, Agentic AI workflows, and Hadoop &amp; Spark pipelines.</p>
+            <div class="modal-meta">
+                <strong>Tools &amp; Focus:</strong> Agentic AI, Generative AI, Hadoop &amp; Spark, SQL<br>
+                <strong>Key Outcome:</strong> Synthesized 6 verified AI &amp; Data Science GeeksforGeeks certifications.
+            </div>
+            <div class="button-group">
+                <a href="contact.html" class="btn btn-primary">Discuss This Project</a>
+                <a href="#projects-heading" class="btn btn-outline">Close</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-6" class="modal-backdrop">
+        <div class="modal-dialog">
+            <a href="#projects-heading" class="modal-close" aria-label="Close modal">&times;</a>
+            <img src="images/project-leadership.jpg" alt="Campus ambassador outreach preview" class="modal-img">
+            <span class="project-tag hobby-tag">Hobby 06 &bull; Community &amp; Outreach</span>
+            <h3>Campus &amp; Global Youth Tech Outreach</h3>
+            <p>Student mobilization and ambassadorial coordination for national and international conferences.</p>
+            <div class="modal-meta">
+                <strong>Focus:</strong> IEEE Outreach, IOY Youth Engagement, Bangla Innovator<br>
+                <strong>Key Outcome:</strong> Best Campus Ambassador at ICAI 2025, ICAI 2026, FastRoboX 1.0 &amp; IOY Champion Ambassador.
+            </div>
+            <div class="button-group">
+                <a href="contact.html" class="btn btn-primary">Collaborate With Me</a>
+                <a href="#projects-heading" class="btn btn-outline">Close</a>
+            </div>
+        </div>
+    </div>
+
+    <a href="#top" class="back-to-top" aria-label="Back to top">&uarr;</a>
+
+    <!-- Footer with Copyright Text -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Jogonnath Das Talukder. All Rights Reserved.</p>
+            <p class="footer-links">
+                Department of Computer Science &amp; Engineering, Leading University, Sylhet &bull;
+                <a href="contact.html">Get in Touch</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

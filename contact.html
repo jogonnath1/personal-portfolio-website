@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Jogonnath Das Talukder — Personal Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+    <!-- Header with Website Title & Navigation Menu -->
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="brand">
+                <h1 class="brand-title">Jogonnath Das Talukder</h1>
+                <p class="brand-subtitle">Personal Portfolio Website &bull; CSE Undergraduate</p>
+            </div>
+            <nav class="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects &amp; Gallery</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <section class="content-section" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact Me</h2>
+            <p class="section-lead">
+                Have a question, project collaboration idea, or feedback? Fill out the form below to get in touch.
+            </p>
+
+            <div class="contact-layout">
+                <!-- Direct Contact Details -->
+                <aside class="contact-info-box">
+                    <h3>Direct Details</h3>
+                    <p>
+                        Feel free to reach out directly via email or phone, or use the contact form.
+                    </p>
+                    <ul>
+                        <li><strong>Name:</strong> Jogonnath Das Talukder</li>
+                        <li><strong>Department:</strong> CSE, Leading University</li>
+                        <li><strong>Location:</strong> Kajolshah, Sylhet, Bangladesh</li>
+                        <li><strong>Email:</strong> <a href="mailto:Jogonnath001@gmail.com">Jogonnath001@gmail.com</a></li>
+                        <li><strong>Phone:</strong> <a href="tel:+8801891498745">+880&nbsp;1891&#8209;498745</a></li>
+                    </ul>
+                </aside>
+
+                <!-- Contact Form with All Required Input Elements -->
+                <form id="contactForm" class="contact-form" action="#form-submitted" method="get">
+                    <!-- 1. Text Input: Name -->
+                    <div class="form-group">
+                        <label for="fullName" class="form-label">Full Name *</label>
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            class="form-control"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <!-- 2. Email Input: Email Address -->
+                    <div class="form-group">
+                        <label for="emailAddress" class="form-label">Email Address *</label>
+                        <input
+                            type="email"
+                            id="emailAddress"
+                            name="emailAddress"
+                            class="form-control"
+                            placeholder="example@email.com"
+                            required
+                        >
+                    </div>
+
+                    <!-- 6. Dropdown Menu (Select): Department or Course -->
+                    <div class="form-group">
+                        <label for="department" class="form-label">Department or Course *</label>
+                        <select id="department" name="department" class="form-control" required>
+                            <option value="">-- Select Department or Course --</option>
+                            <option value="CSE">Computer Science &amp; Engineering (CSE)</option>
+                            <option value="SWE">Software Engineering (SWE)</option>
+                            <option value="EEE">Electrical &amp; Electronic Engineering (EEE)</option>
+                            <option value="Web Technology">Web Technology Course</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <!-- 4. Checkbox: Select Interests -->
+                    <fieldset class="choice-fieldset">
+                        <legend>Select Interests</legend>
+                        <div class="choice-group">
+                            <label class="choice-item">
+                                <input type="checkbox" name="interests[]" value="Web Design">
+                                <span>Web Design</span>
+                            </label>
+                            <label class="choice-item">
+                                <input type="checkbox" name="interests[]" value="Programming">
+                                <span>Programming</span>
+                            </label>
+                            <label class="choice-item">
+                                <input type="checkbox" name="interests[]" value="Database">
+                                <span>Database</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <!-- 5. Radio Buttons: Preferred Contact Method -->
+                    <fieldset class="choice-fieldset">
+                        <legend>Preferred Contact Method</legend>
+                        <div class="choice-group">
+                            <label class="choice-item">
+                                <input type="radio" name="contactMethod" value="Email" checked>
+                                <span>Email</span>
+                            </label>
+                            <label class="choice-item">
+                                <input type="radio" name="contactMethod" value="Phone">
+                                <span>Phone</span>
+                            </label>
+                            <label class="choice-item">
+                                <input type="radio" name="contactMethod" value="LinkedIn">
+                                <span>LinkedIn</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <!-- 3. Textarea: Message or Feedback -->
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message or Feedback *</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            class="form-control"
+                            rows="4"
+                            placeholder="Write your message or feedback here..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <!-- 7. Buttons: Submit, Reset, Alert -->
+                    <div class="button-group">
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                        <button type="reset" class="btn btn-secondary">Reset</button>
+                        <button
+                            type="button"
+                            class="btn btn-accent"
+                            onclick="alert('Thank you for visiting Jogonnath Das Talukder\'s portfolio!');"
+                        >
+                            Alert
+                        </button>
+                    </div>
+
+                    <div id="form-submitted" class="form-status" role="status">
+                        Thank you! Your message has been submitted. Click Reset to clear the form.
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <a href="#top" class="back-to-top" aria-label="Back to top">&uarr;</a>
+
+    <!-- Footer with Copyright Text -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Jogonnath Das Talukder. All Rights Reserved.</p>
+            <p class="footer-links">
+                Department of Computer Science &amp; Engineering, Leading University, Sylhet &bull;
+                <a href="index.html">Back to Home</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
