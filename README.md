@@ -6,7 +6,10 @@ A multi-page **Personal Portfolio Website** built with **semantic HTML5** and **
 - **Live Portfolio (GitHub Pages):** `https://jogonnath1.github.io/personal-portfolio-website/`
 
 ## Course Information
-- **Submitted By:** Jogonnath Das Talukder (Department of Computer Science & Engineering, Leading University, Sylhet)
+- **Submitted By:** Jogonnath Das Talukder
+- **Student ID:** `0182320012101060`
+- **Batch:** `62` | **Section:** `B`
+- **Department & University:** Department of Computer Science & Engineering, Leading University, Sylhet
 - **Course Teacher:** Nargish Jahan
 - **Designation:** Adjunct Lecturer
 
